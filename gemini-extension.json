@@ -1,0 +1,7 @@
+{
+  "name": "deep-research-orchestrator",
+  "version": "1.0.0",
+  "description": "A multi-agent, tool-agnostic research framework for Gemini CLI.",
+  "author": "Abhishekpal92",
+  "license": "MIT"
+}
